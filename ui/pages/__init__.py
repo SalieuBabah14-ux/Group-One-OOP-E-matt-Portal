@@ -1,1 +1,1 @@
-# pages package 
+"""E-MATT Management Information System package."""
